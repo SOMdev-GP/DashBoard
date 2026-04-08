@@ -1,0 +1,14 @@
+# Environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Data (Including large CSVs if they exceed 100MB, but 8MB is fine)
+# healthcare_dataset_dva.csv
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
+.agent/
